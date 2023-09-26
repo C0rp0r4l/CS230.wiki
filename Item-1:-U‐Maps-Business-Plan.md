@@ -17,6 +17,13 @@ How can we make the campus experience more enjoyable and less stressful for stud
 ### Owl Ventures
 Owl Ventures is a global leader in education technology investing. They've invested in a diverse set of educational applications and platforms for students and workers; helping them improve their lives through having personalized learning experiences, learning new skills, ending employee stress, facilitating student study, and improving tech skills. This venture capital firm would fund our startup because we specialize in providing mapping services to universities, decreasing the time and stress new students face every time they enroll in a new institution of higher learning, improving their education.
 
+https://www.owlvc.com/
+
 ### Rethink Capital Partners
 Rethink Capital Partners is a venture capital firm with the goal of investing in education technology companies that focus on providing services to marginalized members of society, such as those in poverty, physically or mentally challenged, incarcerated, immigrants, and experiencing persecution, to thrive in their work, personal life, and civic engagement. Different services provided from startups in their portfolio include AI teacher assisting, training for caregivers, employee upskilling, stem talent training, and university campus improvements. We think this firm would fund our startup because they already have funded multiple other startups that focused on the improvement of university-level education, and we also fit that criteria.
+
+https://rethink-capital.com/
+
+## D. Teams
+
 
