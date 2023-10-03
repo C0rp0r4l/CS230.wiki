@@ -1,9 +1,13 @@
 # Core Items
 
-> * 1st core item
-> * 2nd core item
-> * 3rd core item
-> * 4th core item
-> * 5th core item
+> * No data harvesting
+> * Facilitating students' college experiences
+> * Maintain high security
+> * Incentivize community participation through partial open-source software
+> * Support universities' institutions in order to create community
 
 # Ethics Board
+
+## Mildred Garcia (CSU Chancellor)
+## Kevin Albert (Canvas CEO)
+## Alan Butler (EPIC)
