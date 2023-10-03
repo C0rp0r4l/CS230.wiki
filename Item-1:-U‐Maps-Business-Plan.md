@@ -25,7 +25,7 @@ Rethink Capital Partners is a venture capital firm with the goal of investing in
 https://rethink-capital.com/
 
 ## D. Teams
-<img src="https://github.com/C0rp0r4l/CS230/assets/101679646/0fa9ba87-d29b-445c-8424-b572c68b5ed7" alt="Fernando Herrera" width="40%">
+<img src="https://github.com/C0rp0r4l/CS230/assets/101679646/0fa9ba87-d29b-445c-8424-b572c68b5ed7" alt="Fernando Herrera" width="30%">
 
 
 
