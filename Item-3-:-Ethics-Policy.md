@@ -9,5 +9,5 @@
 # Ethics Board
 
 ## Mildred Garcia (CSU Chancellor)
-## Kevin Albert (Canvas CEO)
+## Steve Daly (Instructure CEO)
 ## Alan Butler (EPIC)
