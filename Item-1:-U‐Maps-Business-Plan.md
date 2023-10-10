@@ -26,7 +26,6 @@ https://rethink-capital.com/
 
 ## D. Teams
 <img src="https://github.com/C0rp0r4l/CS230/assets/101679646/0fa9ba87-d29b-445c-8424-b572c68b5ed7" alt="Fernando Herrera" width="30%"> 
-<p>Fernando is a student of California State University East Bay and is majoring in Computer Science, and plans to graduate in Fall 2023. He recieved his associate's degrees of art and science in the field of mathematics from Chabot community college. He is dedicated to improving his coding skills and learning new programming languages, and aspires to one day work on projects that will be beneficial to society. </p>
 
 <style>
   .image-and-paragraph {
@@ -35,7 +34,7 @@ https://rethink-capital.com/
   }
 
   .image-and-paragraph img {
-    width: 50%;
+    width: 30%;
   }
 </style>
 
