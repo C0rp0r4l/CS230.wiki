@@ -32,6 +32,10 @@ https://rethink-capital.com/
   <p> Fernando is a student of California State University East Bay and is majoring in Computer Science, and plans to graduate in Fall 2023. He recieved his associate's degrees of art and science in the field of mathematics from Chabot community college. He is dedicated to improving his coding skills and learning new programming languages, and aspires to one day work on projects that will be beneficial to society.</p>
 </div>
 
+## E. Strategy
+
+please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startup's potential for the future.
+
 
 
 
