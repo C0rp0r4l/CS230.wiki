@@ -1,1 +1,5 @@
-lorem ipsum
+# Core Values
+
+# Motivation
+
+# Summary
