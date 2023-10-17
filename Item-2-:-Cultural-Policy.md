@@ -11,3 +11,9 @@ At UMaps we strive to build a company culture that is welcoming, and promotes a 
 One great fear is avoiding breaking our golden rule on algorithms and data sales, we understand that if our app gets a large adoption rate there will be the potential for tons of data on student behavior, movement around campus etc. We must resist at all costs the desire to collect and sell this information to other businesses or campus staff. There would be many tempting offers and some administrative staff may even say that by selling them this data we could be improving campus life by giving school leadership valuable insight into student movements and the spaces on campus they take interest in between courses. But out first and foremost loyalty must stand with student privacy.
 
 # Summary
+1. Trust
+2. Community
+3. Innovation
+4. Openness
+5. Simplicity
+6. Human-focused
