@@ -32,6 +32,14 @@ https://rethink-capital.com/
   <p> Fernando is a student of California State University East Bay and is majoring in Computer Science, and plans to graduate in Fall 2023. He received his associate's degrees of art and science in the field of mathematics from Chabot community college. He is dedicated to improving his coding skills and learning new programming languages, and aspires to one day work on projects that will be beneficial to society.</p>
 </div>
 
+<div class="ingrid-paixao">
+  <img src="" alt="Ingrid Paixao" width="30%">
+  <h3> Ingrid Paixao </h3>
+  <p> Ingrid is a third year Computer Science Major  at California State University, East Bay. She received her Computer Science associate's degree from Diablo Valley College. She plans on finishing her degree and go into Information Technology and later into the Cybersecurity field. She hopes to work for companies that encourage women to be active in the tech industry.</p>
+</div>
+
+
+
 ## E. Strategy
 
 please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startup's potential for the future.
