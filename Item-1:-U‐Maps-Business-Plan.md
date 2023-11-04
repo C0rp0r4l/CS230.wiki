@@ -3,7 +3,7 @@
 
 ## B. Long-Term Vision Statement
 ### 1. what are the goals?
-The main objective of our company is to improve the lives of students, through providing easily accessible and intuitive maps of institutions of higher learning. 
+The main objective of our company is to improve the lives of students, through providing easily accessible and intuitive maps of institutions of higher learning. We hope to eventually roll out on our local campus as a proof of concept and to improve the software from student feedback, with refining we hope to partner with the Cal-State system to roll out on other campuses and eventually branch out to other college campuses. Perhaps even pursuing public schools as well for this software.
 
 ### 2. where did your idea come from ( a class, a job, a need)?
 As current college students, when we were new to campus, we found it difficult to find the location of our classes due to the limited interactivity provided on the electronic map of the campus, which is why we came up with the idea to create an application that would address this need of university students.
