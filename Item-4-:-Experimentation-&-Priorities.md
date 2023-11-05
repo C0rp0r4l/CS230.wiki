@@ -5,8 +5,8 @@ To make sure our concept is feasible we need to make a series of tests and exper
 Our current goals will be as follows: 
 * Have tracking for a full size multi-floor building (6 month overall, 3 months for single floor estimated)
 * Building to Building travel between North and South Science buildings (3 month estimated)
-* 100 alpha tester trial (1 month of use followed by 3 months of bug fixes estimated)
-* 300 beta tester trial (1 month of use followed by either 3-6 months fixes depending on feedback)
+* 100 user alpha tester trial (1 month of use followed by 3 months of bug fixes estimated)
+* 300 user beta tester trial (1 month of use followed by either 3-6 months fixes depending on feedback)
 * "Final" Release to CSUEB students for campus use (ongoing fixes and feedback collection)
 
 **Initial Testing of U-Maps on a Single Building**
