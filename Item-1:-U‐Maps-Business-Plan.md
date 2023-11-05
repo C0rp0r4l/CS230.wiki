@@ -58,7 +58,7 @@ Regarding the news bulletin feature, there are many Universities that have websi
 
 ## F. Slogan
 
-(Put Slogan Here)
+Helping "U" get around school!
 
 
 
