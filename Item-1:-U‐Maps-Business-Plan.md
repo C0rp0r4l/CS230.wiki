@@ -50,7 +50,15 @@ please share at least one case study of the closest potential competitor and wha
 
 We could not find any business that is doing interactive mapping of University campuses; however, websites like Google Maps are capable of listing different buildings in certain campuses and leading navigators to that spot. U-Maps goes a step beyond by providing map of individual classrooms and offices around campus. 
 Regarding the news bulletin feature, there are many Universities that have websites or apps to post about different events going on around campus. Those are not unified under one app however. Universities have to independently develop those and U-Maps offers that feature combined with the interactive mapping of the campus.
+* Ultimately we want to have a full Campus launch of U-Maps within 2 years. This broken down into critical steps:
+1. Have tracking for a full size multi-floor building (6 month overall, 3 months for single floor estimated)
+2. Building to Building travel between North and South Science buildings (3 month estimated)
+3. 100 user alpha tester trial (1 month of use followed by 3 months of bug fixes estimated)
+4. 300 user beta tester trial (1 month of use followed by either 3-6 months fixes depending on feedback)
 
+## F. Slogan
+
+(Put Slogan Here)
 
 
 
