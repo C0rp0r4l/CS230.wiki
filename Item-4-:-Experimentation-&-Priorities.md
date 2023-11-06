@@ -5,8 +5,9 @@ To make sure our concept is feasible we need to make a series of tests and exper
 Our current goals will be as follows: 
 * Have tracking for a full size multi-floor building (6 month overall, 3 months for single floor estimated)
 * Building to Building travel between North and South Science buildings (3 month estimated)
-* 100 user alpha tester trial (1 month of use followed by 3 months of bug fixes estimated)
-* 300 user beta tester trial (1 month of use followed by either 3-6 months fixes depending on feedback)
+* 100 user alpha tester trial (1 month of use followed by questionnaire then 3 months of bug fixes estimated)
+* 300 user beta tester trial (1 month of use followed by another questionnaire followed by 3 months of bug fixes)
+* Another 300 user tester trial (1 month of use followed by a final questionnaire to directly compare feedback from the previous test)
 * "Final" Release to CSUEB students for campus use (ongoing fixes and feedback collection)
 
 **Initial Testing of U-Maps on a Single Building**
@@ -21,9 +22,9 @@ We began work on facilitating building to building movement, in this case it was
 
 We opened up the beta program for U-Maps for 100 volunteers. We were able to successfully fill our volunteer slots though at first we were initially concerned we would not fill our numbers as we sat around 87 volunteers. We did encourage participants to reach out to any other students on campus they knew who might be interested and filled our remaining slots. The month of testing across campus did in fact give us a lot of valuable feedback as well as bugs that needed to be taken care of. Within 3 months most major bugs and tweaks to the tracking software were made to improve its effectiveness, we are on deadline for this part of our project. We also began our user feedback questionnaires, asking the testers of things they liked about the software, ways it could be cleaned up or improved visually. Ratings on its usefulness and overall interest in continuing to use it for their time at CSUEB. In this case feedback was mostly positive with around 83% of respondents liking the idea and expressing interest in using U-Maps as part of their regular campus navigation. 
 
-**300 Tester Scenario**
+**300 Tester Scenario (First and Follow Up test)**
 
-We once again opened back up for testers recruiting 300 students to test the software. Once again we did not encounter any kind of catastrophic failure during this month-long testing period. However the amount of bug reports and feedback we received most definitely had increased 3 fold compared to the previous scenario. Having many more people testing meant we were getting mountains of stuff to fix, thankfully we had initially planned for this scenario and instead took 6 months of additional fixes and intermittent testing between students, delaying full release instead. Our user feedback questionnaire came back with an initial approval rating of around 78%. We chalk this up to more users running into bugs that hampered the experience of using the software. With big fixes and further improvements we saw user feedback improve to an interest of 88% and given a larger size of people giving feedback we found this a relieving result to get after several months of fixes and re-testing. 
+We once again opened back up for testers recruiting 300 students to test the software. Once again we did not encounter any kind of catastrophic failure during this month-long testing period. However the amount of bug reports and feedback we received most definitely had increased 2 fold compared to the previous scenario. Having many more people testing meant we were getting mountains of stuff to fix, thankfully we had initially planned for this scenario and instead took 4 months of additional fixes and intermittent testing between students, delaying full release instead. Our user feedback questionnaire came back with an initial approval rating of around 78%. We chalk this up to more users running into bugs that hampered the experience of using the software. With big fixes and further improvements leading up to our second test we saw user feedback improve to an interest of 88% and given a larger size of people giving feedback we found this a relieving result to get after several months of fixes and re-testing. 
 
 **CSUEB Campus Release of U-Maps**
 
