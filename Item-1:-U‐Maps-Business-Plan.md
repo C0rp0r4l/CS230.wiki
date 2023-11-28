@@ -33,7 +33,7 @@ https://rethink-capital.com/
 </div>
 
 <div class="ingrid-paixao">
-  <img src="https://postimg.cc/RWqQGh4P" alt="Ingrid Paixao" width="30%">
+  <img src="https://private-user-images.githubusercontent.com/66692941/286394850-414f98a7-4a20-4b60-b270-3a7c06075c4b.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDEyMDQzODcsIm5iZiI6MTcwMTIwNDA4NywicGF0aCI6Ii82NjY5Mjk0MS8yODYzOTQ4NTAtNDE0Zjk4YTctNGEyMC00YjYwLWIyNzAtM2E3YzA2MDc1YzRiLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBSVdOSllBWDRDU1ZFSDUzQSUyRjIwMjMxMTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTEyOFQyMDQxMjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMmQxNGIzN2Q0YzUyNDUxZWM3NDgzNDRlZjc2YWUyYWMzYzkzMjY3YWUzZWQxZDYwNTEyMTlhZGZhMGVhMzU5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.pqyPMOHS7eI-XgHy14_RmLmGP9MmLsqgazJ6DSm_Y5k" alt="Ingrid Paixao" width="30%">
   <h3> Ingrid Paixao </h3>
   <p> Ingrid is a third year Computer Science Major  at California State University, East Bay and plans to graduate in May 2025. She received her Computer Science associate's degree from Diablo Valley College. She plans on finishing her degree and go into Information Technology and later into the Cybersecurity field. She hopes to work for companies that encourage women to be active in the tech industry.</p>
 </div>
